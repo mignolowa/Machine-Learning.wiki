@@ -42,7 +42,7 @@ https://snap.stanford.edu/data/web-Amazon.html
 
 ## Полезные ссылки по поиску датасетов:
 
-   1. Конечно же Kaggle — место встречи всех любителей соревнований по машинному обучению.
+   1. Kaggle — место встречи всех любителей соревнований по машинному обучению.
    2. Google Dataset Search — поиск датасетов по всей сети интернет. Также, при необходимости можно добавить свои наборы данных.
 https://datasetsearch.research.google.com/
 
@@ -55,5 +55,6 @@ https://datausa.io/
 
 ## Speech dataset
 1.Speech commands dataset version2. (2018) http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz[2] 
+
 2.Speech commands dataset version1 (2017). Available:http://download.tensorflow.org/data/speech_commands_v0.01.tar.gz
 
