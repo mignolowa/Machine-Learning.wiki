@@ -52,9 +52,13 @@ http://mlr.cs.umass.edu/ml/
 https://www.visualdata.io/
    5. DATA USA — полный набор по общедоступным данным США c визуализацией, описанием и инфографикой.
 https://datausa.io/
+6.  Large Scale Visual Recognition Challenge (ILSVRC)-Соревнование по распознаванию изображений 
+
 
 ## Speech dataset
 1.Speech commands dataset version2. (2018) http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz[2] 
 
 2.Speech commands dataset version1 (2017). Available:http://download.tensorflow.org/data/speech_commands_v0.01.tar.gz
+3. Librispeech 
+
 
