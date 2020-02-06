@@ -61,4 +61,8 @@ https://datausa.io/
 2.Speech commands dataset version1 (2017). Available:http://download.tensorflow.org/data/speech_commands_v0.01.tar.gz
 3. Librispeech 
 
-
+## PCB:
+1.  PCB defects 
+http://faculty.neu.edu.cn/yunhyan/NEU_surface_defect_database.html
+2. PCB DSLR DATASET
+https://cvl.tuwien.ac.at/research/cvl-databases/pcb-dslr-dataset/
