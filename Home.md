@@ -1,6 +1,6 @@
 Welcome to the Convolutional-Neural-Network wiki!
 
-# Here is the datasets for machine learning:
+# Here are the datasets for machine learning:
 
 1. Kaggle
 https://www.kaggle.com/datasets
