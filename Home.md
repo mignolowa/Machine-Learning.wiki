@@ -66,3 +66,6 @@ https://datausa.io/
 http://faculty.neu.edu.cn/yunhyan/NEU_surface_defect_database.html
 2. PCB DSLR DATASET
 https://cvl.tuwien.ac.at/research/cvl-databases/pcb-dslr-dataset/
+
+
+https://lionbridge.ai/datasets/best-russian-language-datasets-for-machine-learning/
